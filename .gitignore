@@ -1,0 +1,72 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv311/
+venv/
+env/
+ENV/
+
+# -----------------------------
+# IDE
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Operating System
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Python Packaging
+# -----------------------------
+build/
+dist/
+*.egg-info/
+
+# -----------------------------
+# Jupyter
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Pytest / Coverage
+# -----------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------------
+# Model Checkpoints (Optional)
+# Keep your final trained model,
+# ignore temporary checkpoints.
+# -----------------------------
+*.ckpt
+checkpoints/
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Dataset
+# Uncomment if dataset is too large
+# -----------------------------
+# data/dataset.csv
+
+# -----------------------------
+# Outputs
+# -----------------------------
+outputs/
+
+# -----------------------------
+# MediaPipe Cache (if created)
+# -----------------------------
+*.task.cache
