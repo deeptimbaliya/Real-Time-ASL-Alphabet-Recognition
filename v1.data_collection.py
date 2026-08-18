@@ -1,8 +1,8 @@
 import cv2
-from src.camera import Camera
-from src.hand_detector import HandDetector
-from src.dataset_collector import DatasetCollector
-from src.landmark_processor import LandmarkProcessor
+from src.v1.camera import Camera
+from src.v1.hand_detector import HandDetector
+from src.v1.dataset_collector import DatasetCollector
+from src.v1.landmark_processor import LandmarkProcessor
 
 
 camera= Camera(1,640,480)

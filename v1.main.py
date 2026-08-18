@@ -1,10 +1,10 @@
 import cv2
 from tensorflow import keras
 import joblib
-from src.camera import Camera
-from src.hand_detector import HandDetector
-from src.landmark_processor import LandmarkProcessor
-from src.predictor import Predictor
+from src.v1.camera import Camera
+from src.v1.hand_detector import HandDetector
+from src.v1.landmark_processor import LandmarkProcessor
+from src.v1.predictor import Predictor
 
 model_path = "models\\alphabet_pridictor.keras"
 encoder_path = "models\\label_encoder.pkl"
@@ -15,7 +15,7 @@ label_encoder= joblib.load(encoder_path)
 print("Model and label encoder loaded successfully.")
 model.summary()
 
-camera= Camera(1,640,480)
+camera= Camera(0,640,480)
 hand_detector = HandDetector()
 landmark_processor= LandmarkProcessor()
 predictor = Predictor(model=model, label_encoder=label_encoder)  

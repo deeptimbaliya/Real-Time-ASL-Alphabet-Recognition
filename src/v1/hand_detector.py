@@ -7,7 +7,7 @@ from mediapipe.tasks.python.vision import drawing_utils as mp_drawing
 
 # Path to the downloaded hand landmarker model
 _MODEL_PATH = os.path.join(
-    os.path.dirname(os.path.dirname(__file__)), "models", "hand_landmarker.task"
+    os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "models", "hand_landmarker.task"
 )
 
 # Hand landmark connections (21-point skeleton)
